@@ -45,7 +45,7 @@
   },
   "devDependencies": {
     "@preact/preset-vite": "^2.10.1",
-    "@sentry/vite-plugin": "^5.4.1",
+    "@sentry/vite-plugin": "^11.23.0",
     "@sketch-hq/sketch-file-format-ts": "^6.5.0",
     "@types/chroma-js": "^3.1.1",
     "@types/file-saver": "^2.0.5",
@@ -57,7 +57,7 @@
     "@typescript-eslint/eslint-plugin": "^8.71.1",
     "@typescript-eslint/parser": "^8.71.1",
     "cross-env": "^10.0.0",
-    "eslint": "^8.57.0",
+    "eslint": "^10.16.0",
     "eslint-plugin-import": "^2.26.0",
     "eslint-plugin-react": "^7.25.3",
     "prettier": "^3.2.5",
