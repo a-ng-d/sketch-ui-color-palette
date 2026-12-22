@@ -64,7 +64,7 @@
     "prettier-plugin-css-order": "^2.1.2",
     "sketch-app-types": "^0.1.1",
     "typescript": "^5.4.3",
-    "vite": "^6.2.5",
+    "vite": "^6.4.6",
     "vite-plugin-css-injected-by-js": "^3.5.2"
   },
   "dependencies": {
