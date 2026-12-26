@@ -47,7 +47,6 @@ export default defineConfig(({ mode }) => {
     .filter(
       (key) =>
         key.startsWith('REACT_APP_') &&
-        // The AI goes through the API: never bundle a leftover Mistral key
         !key.startsWith('REACT_APP_MISTRAL_')
     )
     .forEach((key) => {
