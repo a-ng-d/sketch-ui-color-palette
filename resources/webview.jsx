@@ -10,7 +10,6 @@ import {
   setEditor,
 } from '@ui-lib/external/tracking/client'
 import { initSentry } from '@ui-lib/external/monitoring'
-import { initMistral } from '@ui-lib/external/mistral'
 import { initNotion } from '@ui-lib/external/cms'
 import { initSupabase } from '@ui-lib/external/auth'
 import zh_Hans_CN from '@ui-lib/content/translations/zh-Hans-CN.json'
@@ -36,7 +35,6 @@ const sentryDsn = process.env.REACT_APP_SENTRY_DSN
 // eslint-disable-next-line no-undef
 const supabaseAnonKey = process.env.REACT_APP_SUPABASE_PUBLIC_ANON_KEY
 // eslint-disable-next-line no-undef
-const mistralApiKey = process.env.REACT_APP_MISTRAL_AI_API_KEY
 // eslint-disable-next-line no-undef
 const notionApiKey = process.env.REACT_APP_NOTION_API_KEY
 // eslint-disable-next-line no-undef
@@ -132,9 +130,6 @@ if (
 // Supabase
 if (globalConfig.env.isSupabaseEnabled && supabaseAnonKey !== undefined)
   initSupabase(globalConfig.urls.databaseUrl, supabaseAnonKey)
-
-// Mistral AI
-if (globalConfig.env.isMistralAiEnabled) initMistral(mistralApiKey)
 
 // Notion
 if (globalConfig.env.isNotionEnabled && notionApiKey !== undefined)

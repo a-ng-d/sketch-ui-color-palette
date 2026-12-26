@@ -77,6 +77,9 @@ const globalConfig: Config = {
     corsWorkerUrl: isDev
       ? 'http://localhost:8989'
       : (process.env.REACT_APP_CORS_WORKER_URL as string),
+    apiUrl: isDev
+      ? 'http://localhost:8686'
+      : 'https://api.ui-color-palette.com/v1',
     databaseUrl: process.env.REACT_APP_SUPABASE_URL as string,
     authUrl: isDev
       ? 'http://localhost:3000'

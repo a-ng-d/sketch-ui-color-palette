@@ -44,7 +44,12 @@ export default defineConfig(({ mode }) => {
     npm_package_version: process.env.npm_package_version || '0.0.0',
   }
   Object.keys(env)
-    .filter((key) => key.startsWith('REACT_APP_'))
+    .filter(
+      (key) =>
+        key.startsWith('REACT_APP_') &&
+        // The AI goes through the API: never bundle a leftover Mistral key
+        !key.startsWith('REACT_APP_MISTRAL_')
+    )
     .forEach((key) => {
       processEnv[key] = env[key]
     })
