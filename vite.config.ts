@@ -46,8 +46,7 @@ export default defineConfig(({ mode }) => {
   Object.keys(env)
     .filter(
       (key) =>
-        key.startsWith('REACT_APP_') &&
-        !key.startsWith('REACT_APP_MISTRAL_')
+        key.startsWith('REACT_APP_') && !key.startsWith('REACT_APP_MISTRAL_')
     )
     .forEach((key) => {
       processEnv[key] = env[key]
